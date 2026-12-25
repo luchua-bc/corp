@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>luchua | Application security research</title>
+<meta name="description" content="Independent application security research: web, Android, cloud and CI/CD security, static analysis with CodeQL, and responsible disclosure.">
+<link rel="canonical" href="https://luchua-bc.github.io/corp/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="luchua">
+<meta property="og:description" content="Independent application security research and responsible disclosure.">
+<meta property="og:url" content="https://luchua-bc.github.io/corp/">
+<meta property="og:image" content="https://luchua-bc.github.io/corp/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="./"><img src="assets/icon.svg" width="36" height="36" alt="">luchua</a>
+<nav aria-label="Main"><a href="#skills">Skills</a><a href="#work">Work</a><a href="#writing">Writing</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="wrap hero">
+<div>
+<h1>Finding the line of code that puts you at risk.</h1>
+<p class="lead">I’m luchua, an independent application security researcher. I look for vulnerabilities in software, report them responsibly, and turn what I learn into checks others can reuse.</p>
+<div class="actions"><a class="button" href="https://hackerone.com/luchua?type=user">HackerOne profile</a><a href="#work">See my open-source work</a></div>
+</div>
+<img src="assets/hero.svg" width="300" height="300" alt="Shield containing lines of code, one of them flagged">
+</div>
+
+<section id="about"><div class="wrap">
+<h2>Background</h2>
+<div>
+<p>I hunt for bugs on HackerOne as <strong>luchua</strong> and contribute to open source on GitHub as <strong>luchua-bc</strong>.</p>
+<p>My work combines hands-on testing with source code analysis. Testing shows how a flaw behaves in a running system. Code analysis helps find the same flaw everywhere else it occurs.</p>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<dl>
+<div><dt>Web and API security</dt><dd>Authentication, access control, injection, and server-side request handling.</dd></div>
+<div><dt>Android security</dt><dd>App components, WebViews, data storage, and communication between apps.</dd></div>
+<div><dt>Static analysis</dt><dd>Custom CodeQL queries, mainly for Java and its common frameworks.</dd></div>
+<div><dt>Cloud and CI/CD</dt><dd>Exposed credentials, risky configuration, and build pipeline weaknesses.</dd></div>
+<div><dt>Attack surface review</dt><dd>Mapping internet-facing assets and deciding what to examine first.</dd></div>
+<div><dt>Reporting</dt><dd>Clear impact, reproducible evidence, and practical advice on the fix.</dd></div>
+</dl>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2>Achievements</h2>
+<div>
+<h3>Bug bounty on HackerOne</h3>
+<div class="record">
+<div><strong>#774</strong><span>HackerOne rank</span></div>
+<div><strong>105</strong><span>resolved reports</span></div>
+<div><strong>4,006</strong><span>reputation points</span></div>
+<div><strong>5.88</strong><span>signal, 82nd percentile</span></div>
+<div><strong>19.48</strong><span>impact, 87th percentile</span></div>
+<div><strong>19</strong><span>badges earned</span></div>
+</div>
+<p>Member since 2018. Signal reflects how consistently reports are valid, and impact reflects how severe they are.</p>
+<p class="note">From my <a href="https://hackerone.com/luchua?type=user">public HackerOne profile</a>, December 25, 2026.</p>
+<h3 class="work">Open source</h3>
+<div class="record">
+<div><strong>41</strong><span>pull requests merged into GitHub CodeQL</span></div>
+<div><strong>46</strong><span>submissions to GitHub Security Lab</span></div>
+</div>
+<p>CodeQL is GitHub’s code analysis engine. These contributions, made between 2020 and 2022, help developers catch security flaws in their own code.</p>
+<h4>Selected public contributions</h4>
+<ul class="work">
+<li><a href="https://github.com/github/securitylab/issues/670">Detecting hardcoded JWT secret keys</a></li>
+<li><a href="https://github.com/github/securitylab/issues/675">Detecting unsafe resource loading in Spring applications</a></li>
+<li><a href="https://github.com/github/securitylab/issues/425">Detecting sensitive data exposure through Android file intents</a></li>
+<li><a href="https://github.com/github/securitylab/issues/362">Detecting hard-coded Azure credentials</a></li>
+<li><a href="https://github.com/github/securitylab/issues/310">Detecting insecure Spring Boot Actuator configuration</a></li>
+</ul>
+<p class="note">Counts come from public GitHub records, December 2026. <a href="https://github.com/github/codeql/pulls?q=is%3Apr+author%3Aluchua-bc+is%3Amerged">View the merged pull requests</a>.</p>
+</div>
+</div></section>
+
+<section id="writing"><div class="wrap">
+<h2>Writing</h2>
+<article class="paper">
+<h3>How could you address the critical zero-day vulnerability CVE-2021-44228 affecting Apache Log4j2</h3>
+<p>A paper on responding to Log4Shell, the critical Log4j2 vulnerability disclosed in December 2021.</p>
+<a href="https://medium.com/@luchua/how-could-you-address-the-critical-zero-day-vulnerability-cve-2021-44228-affecting-apache-log4j2-be42a1e48a3">Read the paper on Medium</a>
+</article>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<div>
+<p>Find me on <a href="https://hackerone.com/luchua?type=user">HackerOne</a>, <a href="https://github.com/luchua-bc">GitHub</a>, or <a href="https://medium.com/@luchua">Medium</a>.</p>
+<p>I follow each program’s disclosure rules, so this site does not discuss unpublished findings or name the organizations involved.</p>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 luchua</div></footer>
+</body>
+</html>

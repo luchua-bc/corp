@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Shield with one flagged line of code">
+<rect width="64" height="64" rx="14" fill="#12312f"/>
+<path d="M32 9 51 16v15c0 12-8 20-19 25C21 51 13 43 13 31V16Z" fill="#f4f7f5"/>
+<g stroke-width="4.5" stroke-linecap="round"><path d="M22 23h13M22 41h11" stroke="#12312f"/><path d="M22 32h20" stroke="#e2572b"/></g>
+</svg>
